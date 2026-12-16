@@ -2,7 +2,7 @@
 
 ### Principal Software Architect | Agentic AI | Generative AI | Voice AI | Python | .NET | Azure | Google Cloud
 
-I am a software architect and technology professional with **21+ years of experience** designing, developing, and delivering enterprise-grade software solutions.
+I am a software architect and technology professional with **20+ years of experience** designing, developing, and delivering enterprise-grade software solutions.
 
 I specialize in combining enterprise software engineering with modern AI technologies. My experience includes enterprise voice bot platforms using **Google ADK and Gemini for Fortune 500 healthcare**, cloud-native applications, AI-powered automation, intelligent document processing, and distributed systems.
 
