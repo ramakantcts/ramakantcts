@@ -33,12 +33,6 @@ I enjoy solving challenging engineering problems and contributing to technologie
 - Scalable APIs and cloud-native applications
 - Developer tools and open-source infrastructure
 
-## 🏗️ Projects
-
-- **[Divya Vaidik Jyotish](https://github.com/ramakantcts/diyavaidikjyotish)** – A bilingual Vedic astrology content platform.
-
-More technical projects and open-source contributions will be showcased here as they are published.
-
 ## 🌍 Open Source & Collaboration
 
 I am actively looking to contribute to meaningful open-source projects, particularly in:
